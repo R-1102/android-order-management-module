@@ -1,3 +1,4 @@
+/*
 package com.ntg.lmd.mainscreen.ui.components
 
 import androidx.compose.material3.MaterialTheme
@@ -25,3 +26,4 @@ fun statusTint(status: String) =
     } else {
         MaterialTheme.colorScheme.onSurface
     }
+*/

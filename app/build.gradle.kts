@@ -194,6 +194,10 @@ dependencies {
 
     // location lib
     implementation("com.github.R-0515:core-location:-SNAPSHOT")
+
+    //MyOrderMyPool
+    implementation(project(":LMDMyPoolMyOrder"))
+
 }
 
 // Custom tasks for code quality checks

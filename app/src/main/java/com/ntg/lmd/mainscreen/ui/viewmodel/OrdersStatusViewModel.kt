@@ -1,10 +1,11 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
-
+/*
 import androidx.lifecycle.ViewModel
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.model.OrderStatus
 import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
 import kotlinx.coroutines.flow.update
+
 
 class OrdersStatusViewModel(
     private val store: OrdersStore,
@@ -87,3 +88,4 @@ class OrdersStatusViewModel(
         store.state.update { it.copy(orders = filtered.take(pageSize)) }
     }
 }
+*/

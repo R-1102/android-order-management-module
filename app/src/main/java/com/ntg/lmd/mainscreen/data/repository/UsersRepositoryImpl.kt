@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.data.repository
 
+/*
 import com.ntg.lmd.mainscreen.data.datasource.remote.GetUsersApi
 import com.ntg.lmd.mainscreen.domain.model.ActiveUser
 import com.ntg.lmd.mainscreen.domain.model.toDomain
@@ -15,3 +16,4 @@ class UsersRepositoryImpl(
         return list to env.currentUserId
     }
 }
+*/

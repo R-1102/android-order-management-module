@@ -1,4 +1,5 @@
 package com.ntg.lmd.utils
+/*
 
 import android.content.Context
 import androidx.security.crypto.EncryptedSharedPreferences
@@ -65,3 +66,4 @@ class SecureUserStore(
         private const val KEY_USER_NAME = "user_full_name"
     }
 }
+*/

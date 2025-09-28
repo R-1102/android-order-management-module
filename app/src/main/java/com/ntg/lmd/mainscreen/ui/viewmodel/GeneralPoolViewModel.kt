@@ -4,12 +4,12 @@ import android.location.Location
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.lmdmypoolmyorder.domain.model.OrderInfo
+import com.example.lmdmypoolmyorder.domain.model.OrderStatus
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase
 import com.ntg.core.location.location.domain.usecase.GetDeviceLocationsUseCase
 import com.ntg.lmd.mainscreen.data.model.Order
-import com.ntg.lmd.mainscreen.domain.model.OrderInfo
-import com.ntg.lmd.mainscreen.domain.model.OrderStatus
 import com.ntg.lmd.mainscreen.domain.usecase.LoadOrdersUseCase
 import com.ntg.lmd.mainscreen.domain.usecase.OrdersRealtimeUseCase
 import com.ntg.lmd.mainscreen.ui.mapper.toUi

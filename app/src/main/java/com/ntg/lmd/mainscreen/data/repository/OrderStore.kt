@@ -4,7 +4,7 @@ import com.ntg.lmd.mainscreen.data.model.Order
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-
+//New Name UserStore IMPL
 class OrderStore {
     private val _state = MutableStateFlow<List<Order>>(emptyList())
     val state: StateFlow<List<Order>> = _state

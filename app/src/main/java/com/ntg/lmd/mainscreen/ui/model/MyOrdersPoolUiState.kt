@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.model
+/*
 
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.MapMarker
@@ -46,3 +47,4 @@ data class MyOrdersPoolUiState(
     override val selectedMarkerId: String?
         get() = selectedOrderNumber
 }
+*/

@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.model
 
+/*
 sealed class MyPoolLoadResult {
     data object Appended : MyPoolLoadResult()
 
@@ -15,3 +16,4 @@ sealed class MyPoolLoadResult {
         val throwable: Throwable,
     ) : MyPoolLoadResult()
 }
+*/

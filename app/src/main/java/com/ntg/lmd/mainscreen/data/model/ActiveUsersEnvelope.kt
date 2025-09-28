@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.data.model
 
+/*
 import com.google.gson.annotations.SerializedName
 
 data class ActiveUsersEnvelope(
@@ -13,3 +14,4 @@ data class ActiveUserDto(
     val id: String,
     val name: String,
 )
+*/

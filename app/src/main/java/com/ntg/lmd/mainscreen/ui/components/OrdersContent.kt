@@ -1,3 +1,4 @@
+/*
 package com.ntg.lmd.mainscreen.ui.components
 
 import android.content.Intent
@@ -116,3 +117,4 @@ private fun buildOrderListCallbacks(
     onRefresh = { ordersVm.listVM.refresh(context) },
     onLoadMore = { ordersVm.listVM.loadNextPage(context) },
 )
+*/

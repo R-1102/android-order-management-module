@@ -2,6 +2,7 @@ package com.ntg.lmd.mainscreen.domain.repository
 
 import com.ntg.lmd.mainscreen.domain.model.OrdersPage
 
+/*
 interface MyOrdersRepository {
     suspend fun getOrders(
         page: Int,
@@ -11,3 +12,4 @@ interface MyOrdersRepository {
         userOrdersOnly: Boolean? = null,
     ): OrdersPage
 }
+*/

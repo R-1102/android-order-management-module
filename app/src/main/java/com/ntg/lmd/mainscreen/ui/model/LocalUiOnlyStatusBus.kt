@@ -1,6 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.model
 
-import com.ntg.lmd.mainscreen.domain.model.OrderStatus
+/*import com.ntg.lmd.mainscreen.domain.model.OrderStatus
 import kotlinx.coroutines.flow.MutableSharedFlow
 
 object LocalUiOnlyStatusBus {
@@ -9,4 +9,4 @@ object LocalUiOnlyStatusBus {
 
     // Emits `(message, retryAction)` for transient UI errors.
     val errorEvents = MutableSharedFlow<Pair<String, (() -> Unit)?>>(extraBufferCapacity = 8)
-}
+}*/

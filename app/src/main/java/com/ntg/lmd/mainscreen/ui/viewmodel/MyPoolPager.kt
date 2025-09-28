@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.usecase.GetMyOrdersUseCase
@@ -69,3 +70,4 @@ class MyPoolPager(
         private const val PREFETCH_AHEAD_PAGES = 3
     }
 }
+*/

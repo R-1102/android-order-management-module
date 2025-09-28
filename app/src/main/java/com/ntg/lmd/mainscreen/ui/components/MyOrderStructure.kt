@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.components
 
+/*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -301,3 +302,4 @@ data class MenuState(
     val onCancel: () -> Unit,
     val onReassign: () -> Unit,
 )
+*/

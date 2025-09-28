@@ -1,7 +1,8 @@
 package com.ntg.lmd.mainscreen.domain.usecase
-
+/*
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.repository.UpdateOrdersStatusRepository
+
 
 class UpdateOrderStatusUseCase(
     private val repo: UpdateOrdersStatusRepository,
@@ -12,3 +13,4 @@ class UpdateOrderStatusUseCase(
         assignedAgentId: String? = null,
     ): OrderInfo = repo.updateOrderStatus(orderId, statusId, assignedAgentId)
 }
+*/

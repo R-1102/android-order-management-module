@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -178,3 +179,4 @@ class MyPoolViewModel(
         private const val NEAR_END_THRESHOLD = 2
     }
 }
+*/

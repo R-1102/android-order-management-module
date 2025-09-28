@@ -1,15 +1,15 @@
 package com.ntg.lmd
 
 import android.app.Application
+import com.example.lmdmypoolmyorder.di.MyOrderMyPoolModule
+import com.example.lmdmypoolmyorder.di.networkModule
 import com.ntg.core.location.di.locationModule
 import com.ntg.lmd.utils.SupabaseTokenRefresher
 import com.ntg.lmd.authentication.data.datasource.remote.api.AuthApi
-import com.ntg.lmd.di.MyOrderMyPoolModule
 import com.ntg.lmd.di.authModule
 import com.ntg.lmd.di.deliveriesLogModule
 import com.ntg.lmd.di.generalPoolModule
 import com.ntg.lmd.di.monitorModule
-import com.ntg.lmd.di.networkModule
 import com.ntg.lmd.di.ordersHistoryModule
 import com.ntg.lmd.di.securityModule
 import com.ntg.lmd.di.settingsModule

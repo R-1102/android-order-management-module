@@ -1,3 +1,4 @@
+/*
 package com.ntg.lmd.mainscreen.ui.components
 
 import androidx.compose.foundation.layout.Box
@@ -32,3 +33,4 @@ fun emptyView(text: String) {
         Text(text = text)
     }
 }
+*/

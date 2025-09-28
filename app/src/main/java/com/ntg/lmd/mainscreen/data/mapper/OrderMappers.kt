@@ -1,6 +1,6 @@
 package com.ntg.lmd.mainscreen.data.mapper
 
-import com.ntg.lmd.mainscreen.data.model.OrderDto
+/*import com.ntg.lmd.mainscreen.data.model.OrderDto
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.model.OrderStatus.Companion.fromId
 import com.ntg.lmd.mainscreen.domain.model.RelativeTime
@@ -29,4 +29,4 @@ fun OrderDto.toDomain(): OrderInfo =
         customerId = customerId,
         assignedAgentId = assignedAgentId,
         details = null,
-    )
+    )*/

@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.model.OrdersPage
@@ -17,7 +18,9 @@ fun mergeById(
     return map.values.toList()
 }
 
-/** Loop pages until we accumulate at least pageSize items or hit end. */
+*/
+/** Loop pages until we accumulate at least pageSize items or hit end. *//*
+
 suspend fun fillPagesForInitial(
     pageSize: Int,
     fetch: suspend (page: Int, limit: Int) -> OrdersPage,
@@ -55,3 +58,4 @@ fun handleSuccessPaging(
         res.rawCount < pageSize -> MyPoolLoadResult.EndReached(pageAt)
         else -> MyPoolLoadResult.NoChange(pageAt + 1)
     }
+*/

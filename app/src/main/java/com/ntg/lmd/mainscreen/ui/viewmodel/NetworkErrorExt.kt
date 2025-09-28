@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import kotlinx.coroutines.CancellationException
 import retrofit2.HttpException
@@ -42,3 +43,4 @@ private fun httpStatusMessage(
         in HTTP_SERVER_ERROR_MIN..HTTP_SERVER_ERROR_MAX -> "Server error. Please try later."
         else -> "HTTP $code: ${raw ?: "Unexpected error"}"
     }
+*/

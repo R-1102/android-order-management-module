@@ -2,8 +2,8 @@ package com.ntg.lmd.mainscreen.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.lmdmypoolmyorder.domain.paging.OrdersPaging
 import com.ntg.lmd.mainscreen.domain.model.DeliveryLog
-import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
 import com.ntg.lmd.mainscreen.domain.usecase.DeliveryStatusIds
 import com.ntg.lmd.mainscreen.domain.usecase.GetDeliveriesLogFromApiUseCase
 import kotlinx.coroutines.flow.MutableStateFlow

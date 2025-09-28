@@ -1,7 +1,8 @@
 package com.ntg.lmd.mainscreen.data.model
-
+/*
 import com.google.gson.annotations.SerializedName
 import com.ntg.core.location.location.domain.model.Coordinates
+
 
 data class OrdersEnvelope(
     val success: Boolean,
@@ -9,11 +10,13 @@ data class OrdersEnvelope(
     val error: String? = null,
 )
 
+
 data class OrdersData(
     val orders: List<OrderDto> = emptyList(),
     val pagination: PaginationDto? = null,
 )
-
+*/
+/*
 data class PaginationDto(
     @SerializedName("current_page") val currentPage: Int? = null,
     @SerializedName("total_pages") val totalPages: Int? = null,
@@ -79,3 +82,4 @@ data class UserDto(
     @SerializedName("full_name")
     val fullName: String?,
 )
+*/

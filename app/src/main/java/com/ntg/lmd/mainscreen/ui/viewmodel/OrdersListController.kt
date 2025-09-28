@@ -1,5 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
-
+/*
 import android.content.Context
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
@@ -20,6 +20,7 @@ data class OrdersListControllerDeps(
     val errors: OrdersListErrorHandler,
     val throttle: OrdersThrottle,
 )
+
 
 class OrdersListController(
     private val deps: OrdersListControllerDeps,
@@ -173,3 +174,4 @@ class OrdersListController(
         return allOrders.toList() to store.endReached
     }
 }
+*/

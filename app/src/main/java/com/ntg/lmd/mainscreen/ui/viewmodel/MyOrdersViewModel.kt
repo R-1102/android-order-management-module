@@ -1,5 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
-
+/*
 import androidx.lifecycle.ViewModel
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase
@@ -9,6 +9,7 @@ import com.ntg.lmd.utils.SecureUserStore
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+
 
 class MyOrdersViewModel(
     getMyOrders: GetMyOrdersUseCase,
@@ -38,3 +39,4 @@ class MyOrdersViewModel(
         listVM.refreshOrders()
     }
 }
+*/

@@ -40,6 +40,7 @@ googleGmsGoogleServices = "4.4.3"
 firebaseMessaging = "25.0.0"
 appcompat = "1.7.1"
 material = "1.12.0"
+navigationRuntimeKtx = "2.9.5"
 
 [libraries]
 androidx-animation = { module = "androidx.compose.animation:animation", version.ref = "animation" }
@@ -91,6 +92,7 @@ firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 retrofit-v2110 = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofitVersion" }
+androidx-navigation-runtime-ktx = { group = "androidx.navigation", name = "navigation-runtime-ktx", version.ref = "navigationRuntimeKtx" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

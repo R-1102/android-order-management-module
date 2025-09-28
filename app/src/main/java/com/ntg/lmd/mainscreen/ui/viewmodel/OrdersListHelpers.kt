@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
 
+/*
 import android.content.Context
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase
@@ -164,3 +165,4 @@ class OrdersListHelpers(
         }
     }
 }
+*/

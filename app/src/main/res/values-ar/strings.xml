@@ -32,9 +32,8 @@
     <string name="menu_logout">تسجيل الخروج</string>
     <string name="open_menu"> افتح القائمة</string>
 
-    <string name="my_orders_title">طلباتي (%1$d)</string>
+<!--    <string name="my_orders_title">طلباتي (%1$d)</string>
     <string name="search_by_order_number">ابحث برقم الطلب</string>
-    <string name="order_details">تفاصيل الطلب</string>
     <string name="call">اتصال</string>
     <string name="retry">إعادة المحاولة</string>
     <string name="no_active_orders">لا توجد طلبات نشطة.</string>
@@ -61,8 +60,9 @@
     <string name="phone_missing">لا يوجد رقم هاتف متاح</string>
     <string name="enter_agent_name_or_id">أدخل اسم المندوب / المعرّف</string>
     <string name="unit_km">كم</string>
-    <string name="more_options">المزيد من الخيارات</string>
+    <string name="more_options">المزيد من الخيارات</string>-->
 
+    <string name="order_details">تفاصيل الطلب</string>
 
     <string name="title_order_history">سجل الطلبات</string>
     <string name="export_pdf">تصدير PDF</string>

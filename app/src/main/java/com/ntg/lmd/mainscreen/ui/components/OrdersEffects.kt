@@ -1,3 +1,4 @@
+/*
 package com.ntg.lmd.mainscreen.ui.components
 
 import android.content.Context
@@ -88,3 +89,4 @@ private fun updateSuccessEffect(
         }
     }
 }
+*/

@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -41,7 +42,9 @@ class UpdateOrderStatusViewModel(
     ) {
         if (targetStatus == OrderStatus.REASSIGNED && assignedAgentId.isNullOrBlank()) {
             viewModelScope.launch {
-                _error.emit("Missing assignee for REASSIGNED" to { /* no-op */ })
+                _error.emit("Missing assignee for REASSIGNED" to { */
+/* no-op *//*
+ })
             }
             return
         }
@@ -101,3 +104,4 @@ class UpdateOrderStatusViewModel(
         }
     }
 }
+*/

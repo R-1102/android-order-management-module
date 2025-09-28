@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.model
 
+/*
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 
 data class MyOrdersUiState(
@@ -14,3 +15,4 @@ data class MyOrdersUiState(
     val page: Int? = 0,
     val endReached: Boolean = false,
 )
+*/

@@ -1,6 +1,6 @@
 package com.ntg.lmd.mainscreen.domain.model
 
-import com.ntg.lmd.mainscreen.data.model.OrderDto
+import com.example.lmdmypoolmyorder.data.model.OrderDto
 import com.ntg.lmd.mainscreen.domain.usecase.DeliveryStatusIds
 
 private fun mapState(statusId: Int?): DeliveryState =

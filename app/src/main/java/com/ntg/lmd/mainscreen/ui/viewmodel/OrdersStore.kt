@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
+/*
 
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
@@ -14,3 +15,4 @@ class OrdersStore(
     var page: Int = 1
     var endReached: Boolean = false
 }
+*/

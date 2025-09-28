@@ -1,6 +1,6 @@
 package com.ntg.lmd.mainscreen.data.repository
 
-import com.ntg.lmd.mainscreen.data.datasource.remote.OrdersApi
+import com.example.lmdmypoolmyorder.data.api.OrdersApi
 import com.ntg.lmd.mainscreen.domain.model.DeliveryLog
 import com.ntg.lmd.mainscreen.domain.model.toDeliveryLog
 import com.ntg.lmd.mainscreen.domain.repository.DeliveriesLogRepository

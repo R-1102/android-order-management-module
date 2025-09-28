@@ -1,3 +1,4 @@
+/*
 package com.ntg.lmd.mainscreen.ui.components
 
 import androidx.annotation.StringRes
@@ -255,3 +256,4 @@ private fun myOrderCardSimpleDialog(
         onConfirm = onConfirm,
     )
 }
+*/

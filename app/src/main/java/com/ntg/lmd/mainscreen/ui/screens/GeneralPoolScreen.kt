@@ -27,6 +27,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
+import com.example.lmdmypoolmyorder.domain.model.OrderInfo
+import com.example.lmdmypoolmyorder.domain.model.OrderStatus
+import com.example.lmdmypoolmyorder.screen.viewmodel.UpdateOrderStatusViewModel
+import com.example.lmdmypoolmyorder.utils.SecureUserStore
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.IMapStates
 import com.ntg.core.location.location.domain.model.cameraUpdateZoom
@@ -34,16 +38,14 @@ import com.ntg.core.location.location.screen.component.locationPermissionHandler
 import com.ntg.core.location.location.screen.component.provideMapStates
 import com.ntg.core.location.location.screen.mapScreen
 import com.ntg.lmd.R
-import com.ntg.lmd.mainscreen.domain.model.OrderInfo
-import com.ntg.lmd.mainscreen.domain.model.OrderStatus
+
 import com.ntg.lmd.mainscreen.ui.components.distanceFilterBar
 import com.ntg.lmd.mainscreen.ui.components.poolBottomContent
 import com.ntg.lmd.mainscreen.ui.components.searchResultsDropdown
 import com.ntg.lmd.mainscreen.ui.model.GeneralPoolCallbacks
 import com.ntg.lmd.mainscreen.ui.model.GeneralPoolUiState
 import com.ntg.lmd.mainscreen.ui.viewmodel.GeneralPoolViewModel
-import com.ntg.lmd.mainscreen.ui.viewmodel.UpdateOrderStatusViewModel
-import com.ntg.lmd.utils.SecureUserStore
+
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.koin.androidx.compose.koinViewModel

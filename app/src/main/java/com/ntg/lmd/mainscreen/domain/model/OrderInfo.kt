@@ -1,8 +1,9 @@
 package com.ntg.lmd.mainscreen.domain.model
-
+/*
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.MapMarker
 import com.ntg.lmd.order.domain.model.OrderStatusCode
+
 
 sealed class RelativeTime {
     data object JustNow : RelativeTime()
@@ -62,24 +63,5 @@ enum class OrderStatus(
         fun fromId(id: Int?): OrderStatus? = values().firstOrNull { it.id == id }
     }
 }
+*/
 
-fun OrderStatus.toApiId(): Int =
-    when (this) {
-        OrderStatus.ADDED -> STATUS_ADDED
-        OrderStatus.CONFIRMED -> STATUS_CONFIRMED
-        OrderStatus.CANCELED -> OrderStatusCode.CANCELLED.code
-        OrderStatus.REASSIGNED -> STATUS_REASSIGNED
-        OrderStatus.PICKUP -> STATUS_PICKUP
-        OrderStatus.START_DELIVERY -> STATUS_START_DELIVERY
-        OrderStatus.DELIVERY_FAILED -> OrderStatusCode.FAILED.code
-        OrderStatus.DELIVERY_DONE -> OrderStatusCode.DONE.code
-    }
-
-fun OrderInfo.toMapMarker(): MapMarker =
-    MapMarker(
-        id = orderNumber,
-        title = name,
-        coordinates = Coordinates(lat, lng),
-        distanceKm = distanceKm,
-        snippet = orderNumber,
-    )

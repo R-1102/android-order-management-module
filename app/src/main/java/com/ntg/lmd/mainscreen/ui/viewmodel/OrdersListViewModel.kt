@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
 
+/*
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -58,3 +59,4 @@ class OrdersListViewModel(
 
     fun loadNextPage(context: Context) = controller.loadNextPage(context)
 }
+*/

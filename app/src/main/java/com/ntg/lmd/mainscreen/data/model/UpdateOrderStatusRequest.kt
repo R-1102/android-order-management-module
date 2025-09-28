@@ -1,4 +1,5 @@
 package com.ntg.lmd.mainscreen.data.model
+/*
 
 import com.google.gson.annotations.SerializedName
 
@@ -40,3 +41,4 @@ data class UpdatedByDto(
     val email: String?,
     @SerializedName("full_name") val fullName: String?,
 )
+*/

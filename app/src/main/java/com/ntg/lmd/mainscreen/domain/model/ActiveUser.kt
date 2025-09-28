@@ -1,6 +1,7 @@
 package com.ntg.lmd.mainscreen.domain.model
+/*
 
-import com.ntg.lmd.mainscreen.data.model.ActiveUserDto
+import com.example.lmdmypoolmyorder.data.model.ActiveUserDto
 
 data class ActiveUser(
     val id: String,
@@ -8,3 +9,4 @@ data class ActiveUser(
 )
 
 fun ActiveUserDto.toDomain() = ActiveUser(id = id, name = name)
+*/

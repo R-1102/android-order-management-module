@@ -13,7 +13,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.ntg.lmd.mainscreen.domain.model.OrderInfo
+import com.example.lmdmypoolmyorder.domain.model.OrderInfo
 
 @Composable
 fun orderCard(

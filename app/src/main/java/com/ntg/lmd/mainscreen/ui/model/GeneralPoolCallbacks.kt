@@ -1,6 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.model
 
-import com.ntg.lmd.mainscreen.domain.model.OrderInfo
+import com.example.lmdmypoolmyorder.domain.model.OrderInfo
 
 data class GeneralPoolCallbacks(
     val focusOnOrder: (OrderInfo, Boolean) -> Unit,

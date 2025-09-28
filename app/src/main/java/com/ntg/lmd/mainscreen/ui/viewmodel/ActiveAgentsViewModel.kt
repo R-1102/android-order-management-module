@@ -1,13 +1,13 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
-
-import androidx.lifecycle.ViewModel
+/*
+/*import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.ntg.lmd.mainscreen.domain.model.ActiveUser
 import com.ntg.lmd.mainscreen.domain.usecase.GetActiveUsersUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
-import okio.IOException
+import okio.IOException*/
+import com.ntg.lmd.mainscreen.domain.model.ActiveUser
 
 data class AgentsState(
     val isLoading: Boolean = false,
@@ -15,6 +15,7 @@ data class AgentsState(
     val error: String? = null,
     val currentUserId: String? = null,
 )
+
 
 class ActiveAgentsViewModel(
     private val getActiveUsers: GetActiveUsersUseCase,
@@ -40,3 +41,4 @@ class ActiveAgentsViewModel(
         }
     }
 }
+*/

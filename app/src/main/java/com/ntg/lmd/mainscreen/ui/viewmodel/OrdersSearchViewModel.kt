@@ -1,5 +1,6 @@
 package com.ntg.lmd.mainscreen.ui.viewmodel
 
+/*
 import androidx.lifecycle.ViewModel
 import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
@@ -43,3 +44,4 @@ class OrdersSearchViewModel(
         }
     }
 }
+*/
