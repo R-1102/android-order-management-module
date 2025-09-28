@@ -30,7 +30,6 @@ import androidx.navigation.NavController
 import com.example.lmdmypoolmyorder.domain.model.OrderInfo
 import com.example.lmdmypoolmyorder.domain.model.OrderStatus
 import com.example.lmdmypoolmyorder.screen.viewmodel.UpdateOrderStatusViewModel
-import com.example.lmdmypoolmyorder.utils.SecureUserStore
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.IMapStates
 import com.ntg.core.location.location.domain.model.cameraUpdateZoom

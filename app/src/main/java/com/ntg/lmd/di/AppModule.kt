@@ -1,7 +1,6 @@
 package com.ntg.lmd.di
 
 import com.example.lmdmypoolmyorder.data.api.OrdersApi
-import com.example.lmdmypoolmyorder.utils.SecureUserStore
 import com.google.gson.Gson
 import com.ntg.core.location.location.domain.repository.LocationRepository
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase

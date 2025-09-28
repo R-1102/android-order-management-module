@@ -4,7 +4,6 @@ import androidx.lifecycle.ViewModel
 import com.example.lmdmypoolmyorder.domain.usecase.GetMyOrdersUseCase
 import com.example.lmdmypoolmyorder.screen.model.MyOrdersUiState
 import com.example.lmdmypoolmyorder.screen.viewmodel.OrdersStore
-import com.example.lmdmypoolmyorder.utils.SecureUserStore
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
