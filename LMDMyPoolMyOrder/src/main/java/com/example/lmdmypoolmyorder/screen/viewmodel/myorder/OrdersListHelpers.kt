@@ -5,7 +5,6 @@ import com.example.lmdmypoolmyorder.domain.model.OrderInfo
 import com.example.lmdmypoolmyorder.domain.model.OrderStatus
 import com.example.lmdmypoolmyorder.screen.model.LocalUiOnlyStatusBus
 import com.example.lmdmypoolmyorder.screen.model.MyOrdersUiState
-import com.example.lmdmypoolmyorder.screen.viewmodel.OrdersStore
 import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.usecase.ComputeDistancesUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -17,7 +16,6 @@ import kotlin.collections.contains
 import kotlin.collections.filter
 import kotlin.math.min
 
-//@Suppress("UnusedPrivateProperty")
 class OrdersListHelpers(
     private val computeDistancesUseCase: ComputeDistancesUseCase,
 ) {

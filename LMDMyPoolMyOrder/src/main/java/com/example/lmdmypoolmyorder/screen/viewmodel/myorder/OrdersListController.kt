@@ -13,7 +13,6 @@ import java.io.IOException
 import java.net.SocketTimeoutException
 import java.net.UnknownHostException
 import javax.net.ssl.SSLHandshakeException
-import kotlin.compareTo
 import kotlin.coroutines.cancellation.CancellationException
 
 

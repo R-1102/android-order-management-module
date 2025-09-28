@@ -11,7 +11,6 @@ import com.example.lmdmypoolmyorder.screen.model.MyOrderCardCallbacks
 import com.example.lmdmypoolmyorder.screen.viewmodel.UpdateOrderStatusViewModel
 import org.koin.androidx.compose.koinViewModel
 
-/*
 @Composable
 fun myPoolOrderCardItem(
     order: OrderInfo,
@@ -34,4 +33,3 @@ fun myPoolOrderCardItem(
         )
     }
 }
-*/

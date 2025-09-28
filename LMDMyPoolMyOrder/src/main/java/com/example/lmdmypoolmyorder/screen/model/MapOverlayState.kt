@@ -16,9 +16,7 @@ import com.example.lmdmypoolmyorder.screen.viewmodel.myorder.OrdersListPublisher
 import com.example.lmdmypoolmyorder.screen.viewmodel.myorder.OrdersPager
 import com.example.lmdmypoolmyorder.screen.viewmodel.myorder.OrdersThrottle
 import com.example.lmdmypoolmyorder.screen.viewmodel.mypool.MyPoolViewModel
-import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.IMapStates
-
 
 //MyPool
 data class MapOverlayState(

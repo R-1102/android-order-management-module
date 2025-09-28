@@ -6,8 +6,8 @@ import androidx.paging.Pager
 import androidx.paging.PagingConfig
 import androidx.paging.PagingData
 import androidx.paging.cachedIn
+import com.example.lmdmypoolmyorder.domain.paging.OrdersPaging
 import com.ntg.lmd.authentication.ui.components.NotificationPermissionState
-import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
 import com.ntg.lmd.notification.data.dataSource.paging.NotificationsPagingSource
 import com.ntg.lmd.notification.data.model.FCMServiceLocator
 import com.ntg.lmd.notification.domain.model.AgentNotification

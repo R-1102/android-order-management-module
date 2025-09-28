@@ -30,11 +30,9 @@
     <string name="menu_logout">Logout</string>
     <string name="open_menu">Open menu</string>
 
-<!--
     <string name="my_orders_title">My Orders (%1$d)</string>
     <string name="search_by_order_number">Search by Order Number</string>
     <string name="call">Call</string>
-    <string name="retry">Retry</string>
     <string name="no_active_orders">No active orders.</string>
     <string name="no_matching_orders">No matching orders.</string>
     <string name="unable_to_load_orders">Unable to load orders.</string>
@@ -60,7 +58,8 @@
     <string name="enter_agent_name_or_id">Enter agent name / ID</string>
     <string name="unit_km">km</string>
     <string name="more_options">More options</string>
--->
+    <string name="retry">Retry</string>
+
     <string name="order_details">Details</string>
     <string name="title_order_history">Order History</string>
     <string name="export_pdf">Export PDF</string>

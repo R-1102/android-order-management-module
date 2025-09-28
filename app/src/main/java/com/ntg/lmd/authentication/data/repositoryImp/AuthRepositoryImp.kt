@@ -4,12 +4,11 @@ import com.example.lmdmypoolmyorder.utils.SecureUserStore
 import com.ntg.lmd.authentication.data.datasource.model.LoginData
 import com.ntg.lmd.authentication.data.datasource.model.LoginRequest
 import com.ntg.lmd.authentication.data.datasource.model.LoginResponse
-import com.ntg.lmd.authentication.data.datasource.model.User
+import com.ntg.lmd.authentication.data.datasource.model.toAuthUser
 import com.ntg.lmd.authentication.data.datasource.remote.api.AuthApi
 import com.ntg.lmd.authentication.domain.repository.AuthRepository
 import com.ntg.lmd.utils.NetworkError
 import com.ntg.lmd.utils.NetworkResult
-//import com.ntg.lmd.utils.SecureUserStore
 import com.ntg.network.authheader.SecureTokenStore
 
 class AuthRepositoryImp(
@@ -40,7 +39,11 @@ class AuthRepositoryImp(
             NetworkResult.Error(NetworkError.fromException(e))
         }
 
-    override fun getCurrentUser(): User? = userStore.getUser() as User?
+/*
+    override fun getCurrentUser(): User? = userStore.getUser()
+*/
+
+    override fun getCurrentUser(): com.ntg.lmd.authentication.data.datasource.model.User? = userStore.getUser()?.toAuthUser()
 
     override fun isAuthenticated(): Boolean = store.getAccessToken()?.isNotBlank() == true
 

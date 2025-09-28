@@ -33,7 +33,6 @@ import com.ntg.lmd.order.ui.viewmodel.OrderHistoryViewModel
 import com.ntg.lmd.settings.data.SettingsPreferenceDataSource
 import com.ntg.lmd.settings.ui.viewmodel.SettingsViewModel
 import com.ntg.lmd.utils.LogoutManager
-//import com.ntg.lmd.utils.SecureUserStore
 import com.ntg.network.authheader.SecureTokenStore
 import com.ntg.network.authheader.TokenStore
 import com.ntg.network.connectivity.NetworkMonitor
@@ -44,154 +43,116 @@ import org.koin.android.ext.koin.androidContext
 import org.koin.androidx.viewmodel.dsl.viewModel
 import org.koin.dsl.module
 
-val authModule = module {
-    // SecureUserStore
-    single { SecureUserStore(get()) }
+val authModule =
+    module {
+        // SecureUserStore
+        single { SecureUserStore(get()) }
 
-    single<AuthApi> { RetrofitFactory.createNoAuth(AuthApi::class.java) }
+        single<AuthApi> { RetrofitFactory.createNoAuth(AuthApi::class.java) }
 
-    // Repository
-    single<AuthRepository> {
-        AuthRepositoryImp(
-            loginApi = get(),    // AuthApi
-            store = get(),       // SecureTokenStore
-            userStore = get()
-        )
+        // Repository
+        single<AuthRepository> {
+            AuthRepositoryImp(
+                loginApi = get(), // AuthApi
+                store = get(), // SecureTokenStore
+                userStore = get(),
+            )
+        }
+
+        // UseCase + VM
+        factory { LoginUseCase(get()) }
+        viewModel { LoginViewModel(loginUseCase = get()) }
     }
 
-    // UseCase + VM
-    factory { LoginUseCase(get()) }
-    viewModel { LoginViewModel(loginUseCase = get()) }
-}
 
+val socketModule =
+    module {
+        single { Gson() }
+        single { OrderStore() }
+        single<ChangeHandler> { OrdersChangeHandler(gson = get(), store = get()) }
 
-/*
-val networkModule = module {
-    factory<OrdersApi> { RetrofitFactory.createAuthed(OrdersApi::class.java) }
-    factory<UpdatetOrdersStatusApi> { RetrofitFactory.createAuthed(UpdatetOrdersStatusApi::class.java) }
-    factory<GetUsersApi> { RetrofitFactory.createAuthed(GetUsersApi::class.java) }
-}
-*/
-
-
-val socketModule = module {
-    single { Gson() }
-    single { OrderStore() }
-    single<ChangeHandler> { OrdersChangeHandler(gson = get(), store = get()) }
-
-    single {
-        SocketIntegration(
-            baseWsUrl = BuildConfig.WS_BASE_URL,
-            tokenStore = get<TokenStore>(),
-            handler = get<ChangeHandler>(),
-            enableLogging = true
-        ).apply {
-            (get<TokenStore>() as? SecureTokenStore)?.onTokensChanged = { access, _ ->
-                reconnectIfTokenChanged(access)
+        single {
+            SocketIntegration(
+                baseWsUrl = BuildConfig.WS_BASE_URL,
+                tokenStore = get<TokenStore>(),
+                handler = get<ChangeHandler>(),
+                enableLogging = true,
+            ).apply {
+                (get<TokenStore>() as? SecureTokenStore)?.onTokensChanged = { access, _ ->
+                    reconnectIfTokenChanged(access)
+                }
             }
         }
+
+        single { OrdersSocketBridge(socket = get(), store = get(), gson = get()) }
     }
-
-    single { OrdersSocketBridge(socket = get(), store = get(), gson = get()) }
-}
-
 
 val monitorModule =
     module {
         single { NetworkMonitor(get()) }
     }
 
-val securityModule = module {
-    single { SecureTokenStore(androidContext()) }
-    single<TokenStore> { get<SecureTokenStore>() }
-}
-/*val MyOrderMyPoolModule =
+val securityModule =
     module {
-        // Repos
-        single<MyOrdersRepository> { MyOrdersRepositoryImpl(get()) }
-        single<UpdateOrdersStatusRepository> { UpdateOrdersStatusRepositoryImpl(get()) }
-        single<UsersRepository> { UsersRepositoryImpl(get()) }
+        single { SecureTokenStore(androidContext()) }
+        single<TokenStore> { get<SecureTokenStore>() }
+    }
 
-        // UseCases
-        factory { GetMyOrdersUseCase(get()) }
-        factory { UpdateOrderStatusUseCase(get()) }
-        factory { GetActiveUsersUseCase(get()) }
+val ordersHistoryModule =
+    module {
+        single<OrdersHistoryApi> { RetrofitFactory.createAuthed(OrdersHistoryApi::class.java) }
+        single<OrdersRepository> { OrdersRepositoryImpl(get()) }
+        factory { GetOrdersUseCase(get()) }
+        viewModel { OrderHistoryViewModel(get()) }
+    }
+
+val deliveriesLogModule =
+    module {
+        single<OrdersApi> { RetrofitFactory.createAuthed(OrdersApi::class.java) }
+        single<DeliveriesLogRepository> { DeliveriesLogRepositoryImpl(get()) }
+        factory { GetDeliveriesLogFromApiUseCase(get()) }
+        viewModel { DeliveriesLogViewModel(get()) }
+    }
+
+val generalPoolModule =
+    module {
+
+        // Use cases & deps
+        factory { GetDeviceLocationsUseCase(get<LocationRepository>()) }
         factory { ComputeDistancesUseCase() }
 
-        // ViewModels
+        // Repository (requires API and the socket bridge)
+        single<LiveOrdersRepository> { LiveOrdersRepositoryImpl(get(), get<OrdersSocketBridge>()) }
+
+        // Use cases using the repo
+        factory { LoadOrdersUseCase(get<LiveOrdersRepository>()) }
+        factory { OrdersRealtimeUseCase(get<LiveOrdersRepository>()) }
+
+        // ViewModel
         viewModel {
-            MyOrdersViewModel(
-                get(),
-                get(),
-                get(),
+            GeneralPoolViewModel(
+                ordersRealtime = get(),
+                computeDistances = get(),
+                getDeviceLocations = get(),
+                loadOrdersUseCase = get(),
             )
         }
-        viewModel<MyPoolViewModel> {
-            MyPoolViewModel(
-                get(),
-                get(),
-            )
-        }
-        viewModel {
-            UpdateOrderStatusViewModel(
-                get(),
-                get(),
-            )
-        }
-        viewModel { ActiveAgentsViewModel(get()) }
-    }*/
 
-val ordersHistoryModule = module {
-    single<OrdersHistoryApi> { RetrofitFactory.createAuthed(OrdersHistoryApi::class.java) }
-    single<OrdersRepository> { OrdersRepositoryImpl(get()) }
-    factory { GetOrdersUseCase(get()) }
-    viewModel { OrderHistoryViewModel(get()) }
-}
-
-val deliveriesLogModule = module {
-    single<OrdersApi> { RetrofitFactory.createAuthed(OrdersApi::class.java) }
-    single<DeliveriesLogRepository> { DeliveriesLogRepositoryImpl(get()) }
-    factory { GetDeliveriesLogFromApiUseCase(get()) }
-    viewModel { DeliveriesLogViewModel(get()) }
-}
-
-val generalPoolModule = module {
-
-    // Use cases & deps
-    factory { GetDeviceLocationsUseCase(get<LocationRepository>()) }
-    factory { ComputeDistancesUseCase() }
-
-    // Repository (requires API and the socket bridge)
-    single<LiveOrdersRepository> { LiveOrdersRepositoryImpl(get(), get<OrdersSocketBridge>()) }
-
-    // Use cases using the repo
-    factory { LoadOrdersUseCase(get<LiveOrdersRepository>()) }
-    factory { OrdersRealtimeUseCase(get<LiveOrdersRepository>()) }
-
-    // ViewModel
-    viewModel {
-        GeneralPoolViewModel(
-            ordersRealtime    = get(),
-            computeDistances  = get(),
-            getDeviceLocations = get(),
-            loadOrdersUseCase = get(),
-        )
+        // API
+        single<LiveOrdersApiService> { RetrofitFactory.createAuthed(LiveOrdersApiService::class.java) }
     }
 
-    // API
-    single<LiveOrdersApiService> { RetrofitFactory.createAuthed(LiveOrdersApiService::class.java) }
-}
+val settingsModule =
+    module {
+        single { SettingsPreferenceDataSource(get()) }
 
-val settingsModule = module {
-    single { SettingsPreferenceDataSource(get()) }
+        single {
+            LogoutManager(
+                tokenStore = get<SecureTokenStore>(),
+                userStore = get<SecureUserStore>(),
+                socket = get<SocketIntegration>(),
+            )
+        }
 
-    single {
-        LogoutManager(
-            tokenStore = get<SecureTokenStore>(),
-            userStore  = get<SecureUserStore>(),
-            socket     = get<SocketIntegration>()
-        )
+        viewModel { SettingsViewModel(prefs = get(), logoutManager = get()) }
     }
-
-    viewModel { SettingsViewModel(prefs = get(), logoutManager = get()) }
-}

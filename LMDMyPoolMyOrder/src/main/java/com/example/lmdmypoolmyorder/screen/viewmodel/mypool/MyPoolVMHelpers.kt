@@ -1,13 +1,7 @@
 package com.example.lmdmypoolmyorder.screen.viewmodel.mypool
 
 import com.example.lmdmypoolmyorder.domain.model.OrderInfo
-import com.example.lmdmypoolmyorder.screen.model.MyPoolLoadResult
 import com.example.lmdmypoolmyorder.screen.model.OrdersPage
-import java.util.LinkedHashMap
-import kotlin.collections.forEach
-import kotlin.collections.isNotEmpty
-import kotlin.collections.set
-import kotlin.coroutines.cancellation.CancellationException
 
 fun mergeById(
     existing: List<OrderInfo>,
@@ -38,23 +32,3 @@ suspend fun fillPagesForInitial(
 }
 // PagingHelpers.kt (or at bottom of MyPoolViewModel.kt but OUTSIDE the class)
 
-fun handleErrorPaging(ex: Throwable): MyPoolLoadResult =
-    when (ex) {
-        is CancellationException -> throw ex
-        else -> MyPoolLoadResult.Error(ex)
-    }
-
-fun handleSuccessPaging(
-    res: OrdersPage,
-    pageAt: Int,
-    pageSize: Int,
-    append: (items: List<OrderInfo>, rawCount: Int, pageAt: Int) -> Unit,
-): MyPoolLoadResult =
-    when {
-        res.items.isNotEmpty() -> {
-            append(res.items, res.rawCount, pageAt)
-            MyPoolLoadResult.Appended
-        }
-        res.rawCount < pageSize -> MyPoolLoadResult.EndReached(pageAt)
-        else -> MyPoolLoadResult.NoChange(pageAt + 1)
-    }

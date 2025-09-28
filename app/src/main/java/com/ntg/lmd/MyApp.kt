@@ -4,7 +4,6 @@ import android.app.Application
 import com.example.lmdmypoolmyorder.di.MyOrderMyPoolModule
 import com.example.lmdmypoolmyorder.di.networkModule
 import com.ntg.core.location.di.locationModule
-import com.ntg.lmd.utils.SupabaseTokenRefresher
 import com.ntg.lmd.authentication.data.datasource.remote.api.AuthApi
 import com.ntg.lmd.di.authModule
 import com.ntg.lmd.di.deliveriesLogModule
@@ -14,6 +13,7 @@ import com.ntg.lmd.di.ordersHistoryModule
 import com.ntg.lmd.di.securityModule
 import com.ntg.lmd.di.settingsModule
 import com.ntg.lmd.di.socketModule
+import com.ntg.lmd.utils.SupabaseTokenRefresher
 import com.ntg.network.authheader.SecureTokenStore
 import com.ntg.network.authheader.TokenRefresher
 import com.ntg.network.authheader.TokenStore
@@ -31,18 +31,26 @@ class MyApp : Application() {
     override fun onCreate() {
         super.onCreate()
 
-        val cfg = NetworkConfig(
-            baseUrl = BuildConfig.BASE_URL,
-            supabaseKey = BuildConfig.SUPABASE_KEY
-        )
+        val cfg =
+            NetworkConfig(
+                baseUrl = BuildConfig.BASE_URL,
+                supabaseKey = BuildConfig.SUPABASE_KEY,
+            )
 
         val tokenStore: TokenStore = SecureTokenStore(this)
 
-        val authApiNoAuth = RetrofitFactory.apply {
-            init(this@MyApp, cfg, tokenStore, object : TokenRefresher {
-                override suspend fun refresh(refreshToken: String) = null
-            })
-        }.createNoAuth(AuthApi::class.java)
+        val authApiNoAuth =
+            RetrofitFactory
+                .apply {
+                    init(
+                        this@MyApp,
+                        cfg,
+                        tokenStore,
+                        object : TokenRefresher {
+                            override suspend fun refresh(refreshToken: String) = null
+                        },
+                    )
+                }.createNoAuth(AuthApi::class.java)
 
         val refresher = SupabaseTokenRefresher(authApiNoAuth)
 
@@ -50,7 +58,7 @@ class MyApp : Application() {
             appContext = this,
             config = cfg,
             tokenStore = tokenStore,
-            tokenRefresher = refresher
+            tokenRefresher = refresher,
         )
         startKoin {
             androidContext(this@MyApp)
@@ -72,4 +80,3 @@ class MyApp : Application() {
         }
     }
 }
-

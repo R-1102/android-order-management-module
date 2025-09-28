@@ -5,7 +5,6 @@ import com.ntg.core.location.location.domain.model.Coordinates
 import com.ntg.core.location.location.domain.model.MapMarker
 import com.ntg.core.location.location.domain.model.MapUiState
 
-
 data class MyOrdersPoolUiState(
     val isLoading: Boolean = true,
     val isLoadingMore: Boolean = false,

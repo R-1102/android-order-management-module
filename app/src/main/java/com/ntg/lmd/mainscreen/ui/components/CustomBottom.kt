@@ -22,7 +22,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.lmdmypoolmyorder.domain.model.OrderInfo
 import com.ntg.lmd.R
-import com.ntg.lmd.mainscreen.domain.model.OrderInfo
 import java.util.Locale
 
 @Composable
@@ -92,4 +91,3 @@ fun orderAddButton(
         Text(stringResource(R.string.add_to_your_orders), maxLines = 1)
     }
 }
-

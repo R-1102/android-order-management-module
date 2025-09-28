@@ -15,8 +15,6 @@ import com.ntg.horizontallist.GeneralHorizontalList
 import com.ntg.horizontallist.GeneralHorizontalListCallbacks
 import com.ntg.lmd.R
 import com.ntg.lmd.mainscreen.ui.model.GeneralPoolUiState
-import com.ntg.lmd.mainscreen.ui.viewmodel.GeneralPoolViewModel
-
 
 @Composable
 fun poolBottomContent(
@@ -81,4 +79,3 @@ fun ordersHorizontalList(
         }
     }
 }
-

@@ -7,9 +7,8 @@ import com.ntg.network.sockets.ChangeHandler
 
 class OrdersChangeHandler(
     private val gson: Gson,
-    private val store: OrderStore
+    private val store: OrderStore,
 ) : ChangeHandler {
-
     override fun onInsert(record: JsonObject) {
         val order = gson.fromJson(record, Order::class.java)
         store.add(order)
@@ -20,7 +19,10 @@ class OrdersChangeHandler(
         store.update(order)
     }
 
-    override fun onDelete(id: String?, oldRecord: JsonObject?) {
+    override fun onDelete(
+        id: String?,
+        oldRecord: JsonObject?,
+    ) {
         id?.let { store.remove(it) }
     }
 }

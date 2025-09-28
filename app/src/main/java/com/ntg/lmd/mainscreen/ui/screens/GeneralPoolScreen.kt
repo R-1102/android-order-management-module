@@ -38,14 +38,12 @@ import com.ntg.core.location.location.screen.component.locationPermissionHandler
 import com.ntg.core.location.location.screen.component.provideMapStates
 import com.ntg.core.location.location.screen.mapScreen
 import com.ntg.lmd.R
-
 import com.ntg.lmd.mainscreen.ui.components.distanceFilterBar
 import com.ntg.lmd.mainscreen.ui.components.poolBottomContent
 import com.ntg.lmd.mainscreen.ui.components.searchResultsDropdown
 import com.ntg.lmd.mainscreen.ui.model.GeneralPoolCallbacks
 import com.ntg.lmd.mainscreen.ui.model.GeneralPoolUiState
 import com.ntg.lmd.mainscreen.ui.viewmodel.GeneralPoolViewModel
-
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.koin.androidx.compose.koinViewModel
@@ -350,4 +348,3 @@ fun rememberFocusOnOrder(
         }
     }
 }
-

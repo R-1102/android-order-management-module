@@ -3,7 +3,7 @@ package com.ntg.lmd.order.ui.viewmodel
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.ntg.lmd.mainscreen.domain.paging.OrdersPaging
+import com.example.lmdmypoolmyorder.domain.paging.OrdersPaging
 import com.ntg.lmd.order.domain.model.OrderHistoryStatus
 import com.ntg.lmd.order.domain.model.OrderHistoryUi
 import com.ntg.lmd.order.domain.model.OrdersHistoryFilter
