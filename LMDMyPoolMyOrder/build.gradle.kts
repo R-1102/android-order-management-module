@@ -43,10 +43,8 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-
     //Navigation
     implementation(libs.androidx.navigation.compose)
-
     // Retrofit
     implementation(libs.retrofit)
     // Gson Converter
@@ -55,11 +53,9 @@ dependencies {
     implementation(libs.okhttp)
     // OkHttp Logging Interceptor
     implementation(libs.logging.interceptor)
-
     // Koin
     implementation(libs.koin.android)
     implementation(libs.koin.androidx.compose)
-
     //Network
     implementation("com.github.Raghad-almehmadi:network_library:3")
     //Horizontal list library
@@ -69,6 +65,4 @@ dependencies {
     // location lib
     implementation("com.github.R-0515:core-location:-SNAPSHOT")
 
-    // security
-    implementation(libs.androidx.security.crypto)
 }
