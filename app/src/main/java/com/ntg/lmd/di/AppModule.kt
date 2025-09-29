@@ -63,7 +63,6 @@ val authModule =
         viewModel { LoginViewModel(loginUseCase = get()) }
     }
 
-
 val socketModule =
     module {
         single { Gson() }

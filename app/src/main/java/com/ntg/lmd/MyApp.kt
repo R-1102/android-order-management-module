@@ -19,14 +19,10 @@ import com.ntg.network.authheader.TokenRefresher
 import com.ntg.network.authheader.TokenStore
 import com.ntg.network.core.NetworkConfig
 import com.ntg.network.core.RetrofitFactory
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.GlobalContext.startKoin
 
 class MyApp : Application() {
-
     override fun onCreate() {
         super.onCreate()
 
