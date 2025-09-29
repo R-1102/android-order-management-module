@@ -1,5 +1,6 @@
 package com.example.lmdmypoolmyorder.di
 
+import com.example.auth.utils.SecureUserStore
 import com.example.lmdmypoolmyorder.data.api.GetUsersApi
 import com.example.lmdmypoolmyorder.data.api.OrdersApi
 import com.example.lmdmypoolmyorder.data.api.UpdatetOrdersStatusApi
@@ -29,6 +30,8 @@ val networkModule = module {
 
 val MyOrderMyPoolModule =
     module {
+        single { SecureUserStore(get()) }
+
         // Repos
         single<MyOrdersRepository> { MyOrdersRepositoryImpl(get()) }
         single<UpdateOrdersStatusRepository> { UpdateOrdersStatusRepositoryImpl(get()) }

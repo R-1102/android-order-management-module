@@ -64,5 +64,6 @@ dependencies {
     implementation("com.github.etharalrehaili4:verticallist:834045a12a")
     // location lib
     implementation("com.github.R-0515:core-location:-SNAPSHOT")
-
+    //Login/Out
+    implementation("com.github.shsaudhrb:Login-Logout:-SNAPSHOT")
 }
